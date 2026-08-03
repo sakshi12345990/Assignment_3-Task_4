@@ -1,0 +1,85 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#ffffff;
+}
+
+/* Outer Border */
+
+.main-container{
+    background:#cdeffc;
+    padding:20px;
+}
+
+/* Common Box */
+
+.box{
+    color:white;
+    font-size:35px;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* Header */
+
+.header{
+    background:#17b7b5;
+    height:90px;
+    line-height:90px;
+}
+
+/* Aside */
+
+.aside{
+    background:#6bd665;
+    height:500px;
+    line-height:500px;
+}
+
+/* Article */
+
+.article{
+    background:#f6ab45;
+    height:500px;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+}
+
+.article h2{
+    margin-bottom:100px;
+    color:white;
+    font-size:40px;
+}
+
+/* Image Row */
+
+.image-row{
+    margin-top:auto;
+}
+
+/* Images */
+
+.image-box{
+    background:#f8d24a;
+    height:150px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+}
+
+/* Footer */
+
+.footer{
+    background:#17b7b5;
+    height:90px;
+    line-height:90px;
+}
